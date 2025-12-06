@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Users CRUD - Fetch API</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <h1>Lec07: Users CRUD</h1>
+
+  <!-- Thông báo lỗi -->
+  <div id="error" class="error"></div>
+
+  <div class="card">
+  <!-- Search -->
+  <div class="toolbar">
+    <input
+      type="text"
+      id="searchInput"
+      placeholder="Search by name..."
+    />
+    <button id="resetSearchBtn">Clear</button>
+  </div>
+
+  <!-- Bảng users -->
+  <table id="users-table">
+    <thead>
+      <tr>
+        <th>ID</th>
+        <th>Name</th>
+        <th>Email</th>
+        <th>Phone</th>
+        <th>Actions</th>
+      </tr>
+    </thead>
+    <tbody>
+      <!-- JS sẽ render vào đây -->
+    </tbody>
+  </table>
+
+  <!-- Phân trang -->
+  <div class="pagination">
+    <button id="prevPageBtn">Prev</button>
+    <span id="pageInfo"></span>
+    <button id="nextPageBtn">Next</button>
+  </div>
+  </div>
+
+  <hr />
+
+  <!-- Form tạo / sửa user -->
+    <div class="card">
+  <h2 id="formTitle">Create user</h2>
+  <form id="userForm">
+    <!-- hidden để biết đang edit user nào -->
+    <input type="hidden" id="userId" />
+
+    <div class="form-row">
+      <label for="name">Name:</label>
+      <input type="text" id="name" required />
+    </div>
+
+    <div class="form-row">
+      <label for="email">Email:</label>
+      <input type="email" id="email" required />
+    </div>
+
+    <div class="form-row">
+      <label for="phone">Phone:</label>
+      <input type="text" id="phone" required />
+    </div>
+
+    <button type="submit" id="submitBtn">Save</button>
+    <button type="button" id="cancelEditBtn" class="secondary">
+      Cancel
+    </button>
+  </form>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>

@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cửa hàng Sách ABC</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <h1>Cửa hàng Sách ABC</h1>
+        <nav>
+            <ul>
+                <li><a href="#">Trang chủ</a></li>
+                <li><a href="#">Sản phẩm</a></li>
+                <li><a href="#">Liên hệ</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <section>
+            <h2>Giới thiệu cửa hàng</h2>
+            <p>Chúng tôi cung cấp những cuốn sách tuyệt vời cho mọi lứa tuổi!</p>
+        </section>
+
+        <section id="product-list">
+            <article class="product-item">
+                <h3>Sách A</h3>
+                <p>Mô tả ngắn về sách A.</p>
+                <p>Giá: 100,000₫</p>
+            </article>
+            <article class="product-item">
+                <h3>Sách B</h3>
+                <p>Mô tả ngắn về sách B.</p>
+                <p>Giá: 150,000₫</p>
+            </article>
+            <article class="product-item">
+                <h3>Sách C</h3>
+                <p>Mô tả ngắn về sách C.</p>
+                <p>Giá: 200,000₫</p>
+            </article>
+        </section>
+
+        <input type="text" id="searchInput" placeholder="Tìm kiếm sản phẩm...">
+        <button id="searchBtn">Tìm</button>
+
+        <button id="addProductBtn">Thêm sản phẩm</button>
+        <form id="addProductForm" style="display: none;">
+            <input type="text" id="newName" placeholder="Tên sản phẩm" required>
+            <input type="number" id="newPrice" placeholder="Giá" required>
+            <textarea id="newDesc" placeholder="Mô tả" required></textarea>
+            <button type="submit">Thêm</button>
+        </form>
+    </main>
+
+    <footer>
+        <p>Cửa hàng Sách ABC | Địa chỉ: 123 Đường ABC</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
